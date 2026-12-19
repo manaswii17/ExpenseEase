@@ -15,6 +15,14 @@ ExpenseEase is a personal expense tracking web application built using the MERN 
 - Store expense records in MongoDB.
 - Responsive dashboard interface.
 
+## Application Screenshots
+
+### Dashboard – Overview
+![ExpenseEase Dashboard 1](screenshots/dashboard1.png)
+
+### Dashboard – Transactions and Analytics
+![ExpenseEase Dashboard 2](screenshots/dashboard2.png)
+
 ## Tech Stack
 
 **Frontend**
